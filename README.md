@@ -61,8 +61,8 @@ Ce que je cherche à faire dans chaque projet : que la donnée serve à **décid
 - **Portfolio** · [nathankindo008-dot.github.io/portofolio](https://nathankindo008-dot.github.io/portofolio)
 - **GitHub** · [@nathankindo008-dot](https://github.com/nathankindo008-dot)
 <!-- Complète les deux lignes ci-dessous puis retire les chevrons -->
-- **LinkedIn** · <!-- https://linkedin.com/in/ton-profil -->
-- **E-mail** · <!-- ton.email@exemple.com -->
+- **LinkedIn** · <!--https://linkedin.com/in/ton-profil](https://www.linkedin.com/in/nathan-kindo-20543b2a0/ -->
+- **E-mail** · <!-- nathankindo008@gmail.com -->
 
 ---
 
