@@ -1,13 +1,25 @@
 <h1 align="center">KINDO Pawentaore Nathan</h1>
 
 <p align="center">
-  <b>Data Scientist &amp; Ingenieur Statisticien Economiste</b><br/>
+  <b>Data Scientist &amp; Ingénieur Statisticien Économiste</b><br/>
   <sub>ENSEA — École Nationale Supérieure de Statistique et d'Économie Appliquée · Abidjan, Côte d'Ivoire 🇨🇮</sub>
 </p>
 
 <p align="center">
   <a href="#-français">🇫🇷 Français</a> ·
   <a href="#-english">🇬🇧 English</a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nathan-kindo-20543b2a0/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:nathankindo008@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
+  </a>
+  <a href="https://nathankindo008-dot.github.io/portofolio">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/>
+  </a>
 </p>
 
 <p align="center">
@@ -60,9 +72,8 @@ Ce que je cherche à faire dans chaque projet : que la donnée serve à **décid
 
 - **Portfolio** · [nathankindo008-dot.github.io/portofolio](https://nathankindo008-dot.github.io/portofolio)
 - **GitHub** · [@nathankindo008-dot](https://github.com/nathankindo008-dot)
-<!-- Complète les deux lignes ci-dessous puis retire les chevrons -->
-- **LinkedIn** · <!--https://linkedin.com/in/ton-profil](https://www.linkedin.com/in/nathan-kindo-20543b2a0/ -->
-- **E-mail** · <!-- nathankindo008@gmail.com -->
+- **LinkedIn** · [nathan-kindo](https://www.linkedin.com/in/nathan-kindo-20543b2a0/)
+- **E-mail** · [nathankindo008@gmail.com](mailto:nathankindo008@gmail.com)
 
 ---
 
@@ -104,6 +115,8 @@ What I aim for in every project: data that supports a **decision**, not just a c
 
 - **Portfolio** · [nathankindo008-dot.github.io/portofolio](https://nathankindo008-dot.github.io/portofolio)
 - **GitHub** · [@nathankindo008-dot](https://github.com/nathankindo008-dot)
+- **LinkedIn** · [nathan-kindo](https://www.linkedin.com/in/nathan-kindo-20543b2a0/)
+- **E-mail** · [nathankindo008@gmail.com](mailto:nathankindo008@gmail.com)
 
 ---
 
