@@ -1,7 +1,7 @@
 <h1 align="center">KINDO Pawentaore Nathan</h1>
 
 <p align="center">
-  <b>Data Scientist &amp; Analyste Statisticien</b><br/>
+  <b>Data Scientist &amp; Ingenieur Statisticien Economiste</b><br/>
   <sub>ENSEA — École Nationale Supérieure de Statistique et d'Économie Appliquée · Abidjan, Côte d'Ivoire 🇨🇮</sub>
 </p>
 
